@@ -1,7 +1,7 @@
 const CordovaConfig = require('cordova-config');
 const fs = require('fs-extra');
 const path = require('path');
-const spawn = require('cross-spawn');
+const {spawn} = require('cross-spawn');
 
 function silentSpawn(bin, args, cwd) {
 	return new Promise((resolve, reject) => {

@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "cordova-config": "^0.7.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "fs-extra": "^11.4.1"
   }
 }
