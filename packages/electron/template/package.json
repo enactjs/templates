@@ -36,7 +36,7 @@
     }
   },
   "browserslist": [
-    "Electron >=44.0"
+    "Electron >=45.0"
   ],
   "dependencies": {
     "@enact/core": "^5.7.1",
