@@ -17,9 +17,7 @@
     "stage-win": "npm run stage -- --platform=win32 --arch=all --icon=main/assets/icon.ico",
     "stage-mac": "npm run stage -- --platform=darwin --arch=all --icon=main/assets/icon.icns ",
     "stage-linux": "npm run stage -- --platform=linux --arch=all",
-    "clean": "enact clean bin",
     "lint": "enact lint  -- --env=browser,node --ignore-pattern \"bin/*\" .",
-    "license": "enact license",
     "test": "enact test",
     "test-watch": "enact test --watch"
   },

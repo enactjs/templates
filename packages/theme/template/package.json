@@ -5,7 +5,6 @@
   "author": "",
   "main": "index.js",
   "scripts": {
-    "clean": "enact clean",
     "lint": "enact lint --strict",
     "test": "enact test",
     "test-watch": "enact test --watch",
