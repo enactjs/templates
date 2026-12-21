@@ -9,9 +9,7 @@
     "pack": "enact pack -o www",
     "pack-p": "enact pack -p -o www",
     "watch": "enact pack --watch -o www",
-    "clean": "enact clean www",
     "lint": "enact lint  -- --ignore-pattern \"www/*\" .",
-    "license": "enact license",
     "test": "enact test",
     "test-watch": "enact test --watch"
   },

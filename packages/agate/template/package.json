@@ -9,9 +9,7 @@
     "pack": "enact pack",
     "pack-p": "enact pack -p",
     "watch": "enact pack --watch",
-    "clean": "enact clean",
     "lint": "enact lint .",
-    "license": "enact license",
     "test": "enact test",
     "test-watch": "enact test --watch"
   },
