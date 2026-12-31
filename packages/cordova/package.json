@@ -1,6 +1,6 @@
 {
   "name": "@enact/template-cordova",
-  "version": "5.5.0",
+  "version": "5.5.1",
   "description": "A template generator for Enact Cordova applications.",
   "main": "index.js",
   "author": "Jason Robitaille <jason.robitaille@lge.com>",
@@ -12,14 +12,14 @@
   "homepage": "https://github.com/enactjs/templates/tree/master/packages/cordova#readme",
   "license": "Apache-2.0",
   "engines": {
-    "node": ">=14.14.0"
+    "node": ">=22.13.0"
   },
   "publishConfig": {
     "access": "public"
   },
   "dependencies": {
     "cordova-config": "^0.7.0",
-    "cross-spawn": "^7.0.6",
-    "fs-extra": "^11.3.5"
+    "cross-spawn": "^8.0.0",
+    "fs-extra": "^11.4.1"
   }
 }
